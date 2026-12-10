@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-11-29'
+  last_updated: '2026-12-10'
 papers:
   a2HFeq0AAAAJ:0EnyYjriUFMC:
     citations: 1
@@ -18,7 +18,7 @@ papers:
     title: Which Dwarf Is This? Doppeldwarf-306 and Near-Identical Instance Retrieval
     year: '2026'
   a2HFeq0AAAAJ:WF5omc3nYNoC:
-    citations: 4
+    citations: 5
     title: Planning data center waste heat re-use in a university campus-a case study and software tools
     year: '2023'
   a2HFeq0AAAAJ:_FxGoFyzp5QC:
@@ -34,6 +34,6 @@ papers:
     title: 'SpaRRTa: A synthetic benchmark for evaluating spatial intelligence in visual foundation models'
     year: '2026'
   a2HFeq0AAAAJ:roLk4NBRz8UC:
-    citations: 26
+    citations: 27
     title: DDPG-based reinforcement learning for controlling a spatial three-section continuum robot
     year: '2024'
