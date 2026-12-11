@@ -118,7 +118,7 @@ grants:
     grant_number: "957845"
     url: https://cordis.europa.eu/project/id/957845/results
     role: "AI Researcher & Developer (via PSNC)"
-    note: "Contributed to the Poznań – Warta Campus pilot (WP5), including [ACM e-Energy '23](https://dl.acm.org/doi/10.1145/3599733.3600256) and public [CORDIS project results & deliverables](https://cordis.europa.eu/project/id/957845/results)."
+    note: "Contributed to the Poznań – Warta Campus pilot (WP5), including [ACM e-Energy '23](https://dl.acm.org/doi/10.1145/3599733.3600256), [CORDIS project results & deliverables](https://cordis.europa.eu/project/id/957845/results), and PUT SIN records ([i58389](https://sin.put.poznan.pl/publications/details/i58389), [i60104](https://sin.put.poznan.pl/publications/details/i60104))."
 
 organizing:
   - date_sort: 2026-06
