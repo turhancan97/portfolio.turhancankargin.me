@@ -2,7 +2,7 @@
 layout: page
 permalink: /experience/
 title: experience
-description: Professional experience, awards, and service in machine learning, robotics, and engineering.
+description: Professional experience, research grants, awards, and service in machine learning, robotics, and engineering.
 nav: true
 nav_order: 4
 ---
@@ -35,6 +35,27 @@ nav_order: 4
   </article>
 {% endfor %}
 </div>
+
+## Research Grants {#grants}
+
+<ul class="service-list list-unstyled mt-3 mb-4">
+{% for grant in site.data.experience.grants %}
+  <li class="mb-3">
+    <div class="text-muted small">{{ grant.period }} · {{ grant.program }} · {{ grant.funder }}{% if grant.grant_number %} · No. {{ grant.grant_number }}{% endif %}</div>
+    <div>
+      {% if grant.url %}
+      <strong><a href="{{ grant.url }}" target="_blank" rel="noopener noreferrer">{{ grant.title }}</a></strong>
+      {% else %}
+      <strong>{{ grant.title }}</strong>
+      {% endif %}
+      {% if grant.role %} — {{ grant.role }}{% endif %}
+    </div>
+    {% if grant.note %}
+    <div class="fst-italic mt-1 small">{{ grant.note | markdownify | remove: '<p>' | remove: '</p>' | strip }}</div>
+    {% endif %}
+  </li>
+{% endfor %}
+</ul>
 
 ## Awards & Honors {#awards}
 

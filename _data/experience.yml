@@ -30,7 +30,7 @@ work:
     image: assets/img/experience/PSNC.png
     highlights:
       - Applied machine learning, statistical modeling, and large-scale time-series analytics to research and innovation projects in the ICT Energy Efficient Technologies Department.
-      - Delivered anomaly detection, time-series forecasting, and simulation of renewable energy system configurations, including work on the EU-funded RENergetic project.
+      - Delivered anomaly detection, time-series forecasting, and simulation of renewable energy system configurations, including work on the EU-funded [RENergetic](https://cordis.europa.eu/project/id/957845/results) project.
       - Developed a replicable ML workflow for multi-site energy forecasting that integrates with energy management systems without requiring in-house ML expertise.
       - Contributed to a recommendation-based Heat Demand Response (HDR) system that forecasts baseline consumption and proposes energy-saving measures when user-defined limits are exceeded.
 
@@ -95,6 +95,30 @@ work:
     highlights:
       - Designed electrical control panels using SEE Electrical.
       - Developed PLC software in TIA Portal and supported PLC hardware design.
+
+grants:
+  - period: "2024 – 2027"
+    title: "Sustainable computer vision for autonomous machines"
+    program: "SONATA BIS 13"
+    funder: "National Science Centre (NCN), Poland"
+    grant_number: "2023/50/E/ST6/00469"
+    role: "PhD Researcher (doctoral scholarship funded by grant)"
+
+  - period: "2023 – 2026"
+    title: "Interpretable and sustainable artificial intelligence with intuitive explanations"
+    program: "OPUS 24"
+    funder: "National Science Centre (NCN), Poland"
+    grant_number: "2022/47/B/ST6/03397"
+    role: "Volunteer Researcher"
+
+  - period: "Mar 2022 – Jan 2025"
+    title: "RENergetic — Community-empowered Sustainable Multi-Vector Energy Islands"
+    program: "EU Horizon 2020"
+    funder: "European Commission"
+    grant_number: "957845"
+    url: https://cordis.europa.eu/project/id/957845/results
+    role: "AI Researcher & Developer (via PSNC)"
+    note: "Contributed to the Poznań – Warta Campus pilot (WP5), including [ACM e-Energy '23](https://dl.acm.org/doi/10.1145/3599733.3600256) and public [CORDIS project results & deliverables](https://cordis.europa.eu/project/id/957845/results)."
 
 organizing:
   - date_sort: 2026-06
