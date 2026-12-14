@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-10'
+  last_updated: '2026-12-14'
 papers:
   a2HFeq0AAAAJ:0EnyYjriUFMC:
     citations: 1
@@ -10,7 +10,7 @@ papers:
     title: 'WildMatch: Weakly Supervised Image Matcher Adaptation for Wildlife Re-Identification'
     year: '2026'
   a2HFeq0AAAAJ:LkGwnXOMwfcC:
-    citations: 44
+    citations: 45
     title: A reinforcement learning approach for continuum robot control
     year: '2023'
   a2HFeq0AAAAJ:MXK_kJrjxJIC:
