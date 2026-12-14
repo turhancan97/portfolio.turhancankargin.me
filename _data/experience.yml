@@ -97,6 +97,15 @@ work:
       - Developed PLC software in TIA Portal and supported PLC hardware design.
 
 grants:
+  - period: "2027 – 2029 (2 years)"
+    title: "Spatially Grounded Visual Foundation Models for Reliable Embodied Agents"
+    program: "PRELUDIUM 25 (ST6)"
+    funder: "National Science Centre (NCN), Poland"
+    grant_number: "2026/61/N/ST6/05635"
+    url: https://www.ncn.gov.pl/aktualnosci/2026-12-14-wyniki-wiosennej-edycji-konkursow-ncn
+    role: "Principal Investigator (PI)"
+    note: "Awarded 99,786 PLN for a 2-year project at Jagiellonian University; ranked 3rd highest in the ST6 (Computer Science) panel (21 funded projects)."
+
   - period: "2024 – 2027"
     title: "Sustainable computer vision for autonomous machines"
     program: "SONATA BIS 13"
