@@ -10,3 +10,31 @@
 
 "IJCV":
   url: https://link.springer.com/journal/11263
+  color: "#4C96B7"
+
+"ACS":
+  url: https://journals.pan.pl/acs
+  color: "#4C96B7"
+
+"Franklin Open":
+  url: https://www.sciencedirect.com/journal/franklin-open
+  color: "#4C96B7"
+
+"JINT":
+  url: https://link.springer.com/journal/10846
+  color: "#4C96B7"
+
+"Applied Sciences":
+  url: https://www.mdpi.com/journal/applsci
+  color: "#4C96B7"
+
+"ACM e-Energy":
+  url: https://energy.acm.org/conferences/eenergy/
+  color: "#4C96B7"
+
+"ICASEM":
+  color: "#4C96B7"
+
+"arXiv":
+  url: https://arxiv.org
+  color: "#B31B1B"
