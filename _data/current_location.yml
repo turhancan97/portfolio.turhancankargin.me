@@ -1,7 +1,7 @@
 # Synced from Swarm via .github/workflows/sync-swarm-location.yml (bin/sync_swarm_location.py).
-city: Lesser Poland Voivodeship
+city: Kraków
 country: Poland
 label: Currently in
-source: swarm
-checkin_at: "2026-12-17T09:10:49Z"
-synced_at: "2026-12-29T15:29:27.350202Z"
+source: fallback
+checkin_at: null
+synced_at: "2026-12-31T14:57:49.458984Z"
